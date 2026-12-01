@@ -72,7 +72,7 @@ You have the right to:
 - **Request Deletion:** Request the removal of your personal data (such as saved private VC presets, study statistics, or ticket records, subject to legitimate moderation and safety retention requirements).
 - **Opt Out of Optional Features:** You may avoid voice study tracking by not joining tracked study voice channels, and you may avoid ticket message logging by not opening a support ticket.
 
-To submit a data access or deletion request, please contact the server administration via a support ticket in **CA Study Hub** or email **[Your Contact Email]**.
+To submit a data access or deletion request, please contact the server administration via a support ticket in **CA Study Hub**
 
 ---
 
