@@ -1,88 +1,97 @@
-# Privacy Policy — Cash Mod
+# Privacy Policy — Cash Mod & Commerzo
 
-**Last Updated:** December 1, 2026
+**Last Updated:** December 18, 2026
 
-This Privacy Policy explains how **Cash Mod** ("the Bot", "we", "us") collects, uses, stores, encrypts, and protects data when you interact with it on Discord, specifically within the **Commerzo** Discord community and its paired staff server.
+This Privacy Policy explains how **Cash Mod** ("the Bot") and the **Commerzo** web dashboard (`https://commerzo.in`) ("we", "us") collect, use, store, encrypt, and protect data when you interact with us on Discord—specifically within the **Commerzo (CA Study Hub)** community server and its paired staff server—or log in to the Commerzo website.
 
-By remaining in a server where Cash Mod operates or by interacting with its commands, voice channels, or support tickets, you acknowledge the practices described in this policy.
+By remaining in a server where Cash Mod operates or by interacting with its commands, channels, tickets, or web dashboard, you acknowledge the practices described in this policy.
 
 ---
 
 ## 1. Data We Collect
 
-Cash Mod collects only the data strictly necessary to operate its community management, voice room, study tracking, moderation, and support features:
+Cash Mod and Commerzo collect only the data necessary to operate our study-productivity, voice room, community statistics, anti-spam, moderation, and support features:
 
-### A. Discord User & Member Identifiers
-- **User IDs, Usernames/Tags, Display Names, and Avatar URLs:** Used to identify members for moderation cases, support tickets, welcome cards, private voice room ownership, and study leaderboards.
-- **Guild & Channel IDs:** Used to associate actions, voice rooms, and tickets with the appropriate server and channels.
+### A. Discord User, Member Directory & Web OAuth2 Data
+- **Member Directory Profiles:** Discord User IDs, usernames, global display names, server nicknames, avatar hashes/URLs, server join timestamps, assigned role IDs, bot status, server boost timestamps (`premiumSince`), and active communication timeout timestamps.
+- **Member Change Audit History:** Records of changes to member usernames, nicknames, assigned roles, boost status, and timeouts for moderation and verification context.
+- **Web Dashboard Authentication (`https://commerzo.in`):** When you sign in using Discord OAuth2, we store your Discord ID, username, display name, avatar hash, server membership/role eligibility, encrypted OAuth token credentials, and session records.
 
-### B. Voice & Study Activity Data
-- **Voice Channel State:** Join/leave events, channel IDs, camera on/off state (for study classification), and session durations used to:
-  - Create, number, and clean up temporary **Join-to-Create (JTC)** and **Private Voice Rooms**.
-  - Calculate study time, active study days, and ranks on the **Study Leaderboard** (`/profile`, `/leaderboard`).
-- **Private Voice Room Presets:** Custom room names, user limits, lock/hide preferences, and trusted/blocked user ID lists saved by users.
+### B. Voice, Study, Focus & Partner Activity Data
+- **Voice & Study Tracking:** Voice channel join, move, and leave timestamps, channel IDs, camera on/off state (for `CAMS` vs. `Non-CAMS` study classification), and session durations used to:
+  - Create, order, and clean up temporary **Join-to-Create (JTC)** and **Private Voice Rooms** (`/vc`).
+  - Maintain live member-count and active voice-study server counters.
+  - Calculate daily, weekly, and monthly study totals, assign study rank milestone roles, and generate `/profile` cards, `/leaderboard` rankings, and monthly Hall of Fame records.
+- **Private Voice Room Presets & Controls:** Custom room names, user limits, lock/hide states, and trusted/blocked user ID lists saved by users.
+- **Productivity & Study Partners:** Daily persistent goals (`/goal`), session goals (`/session-goal`), Pomodoro timer state and daily stats (`/pomodoro`), study partnership links/requests, dashboard notifications, and user-configured privacy visibility preferences.
 
-### C. Support Ticket Data
-- **Ticket Metadata & Message Content:** When you voluntarily open a support ticket, messages, attachment metadata, edits, and deletions sent inside the active ticket channel are processed and mirrored between the community ticket channel and the staff ticket channel.
-- **Ticket Transcripts:** Upon ticket closure, an archived transcript (HTML/PDF) of the ticket conversation is generated and stored for support and moderation record-keeping.
-- *Messages sent outside of active support ticket channels are not mirrored or stored as ticket transcripts.*
+### C. Message Content & Interaction Data
+- **Automated Anti-Spam Protection (SpamShield):** Messages sent in non-exempt server channels are inspected ephemerally in memory (normalized text, SHA-256 content hashes, character-shingle similarity fingerprints, attachment metadata, and mention patterns) to detect and contain cross-channel spam bursts, floods, and mass mentions. If containment triggers, a sanitized alert preview is sent to the staff spam-log channel.
+- **AFK Status & Mention Digest (`/afk`):** User-configured AFK status messages are stored while active. When an active AFK user is explicitly mentioned, Cash Mod records the mention metadata (message ID, channel ID, author ID/tag, message link, timestamp, and a brief excerpt of up to 120 characters) to send a DM digest when the user returns.
+- **Support Tickets & Transcripts:** When you open or participate in a support ticket, messages, embeds, attachments, replies, edits, and deletions inside active ticket channels are mirrored between the main community server and the private staff server (and displayed to authorized staff/participants on the web dashboard). Upon closure, HTML and PDF transcripts are generated and archived.
 
 ### D. Moderation & Case Records
-- **Reports, Warnings, & Actions:** Records of user reports (`/report`), moderator warnings (`/warn`), and moderation actions (`/action`, including timeouts/mutes, kicks, and bans), along with timestamps, case IDs, and moderator-provided reasons.
+- **Reports, Warnings & Sanctions:** Records of member reports (`/report`), staff warnings (`/warn`), moderation actions (`/action`, including warnings, timeouts, kicks, and bans), case IDs, pending rejoin notices, timestamps, and moderator-provided reasons.
 
 ---
 
 ## 2. How We Use Your Data
 
-We use the collected data solely to:
-1. Provide automated voice channel creation, management, and permissions.
-2. Track and display community study statistics and leaderboards.
-3. Facilitate cross-server staff support tickets and maintain support transcripts.
-4. Enforce server rules, track moderation history, and process member reports.
-5. Generate welcome images and update server member-count statistics.
-6. Format staff announcements and moderation log entries. **User message content is never used to train machine learning or AI models.**
+We use collected data solely to:
+1. Create, manage, and secure public JTC and private study voice rooms.
+2. Track study time, assign earned rank milestone roles, and render `/profile` and `/leaderboard` visuals.
+3. Sync goals, Pomodoro timers, study partners, and private VC controls between Discord and `https://commerzo.in`.
+4. Generate personalized welcome banner images and update server member/voice statistics channels.
+5. Deliver `/afk` status replies and missed-mention DM digests.
+6. Protect the community from raids and spam via real-time SpamShield containment.
+7. Operate cross-server support tickets, maintain transcripts, and enforce server rules and moderation cases.
+8. Fetch and publish official ICAI exam announcements and admit card updates (`/announcement`).
 
-We do **not** sell, rent, or trade your data to third parties, and we do **not** use your data for advertising or profiling.
+### AI & Machine Learning Disclosure
+- **General member chat messages are never sent to AI models, and Discord user data or message content is never used to train machine learning or AI models.**
+
+We do **not** sell, rent, or trade your personal data to third parties, and we do **not** use your data for advertising or marketing.
 
 ---
 
-## 3. Data Storage, Encryption, and Security
+## 3. Data Storage, Encryption & Security
 
-We take the security of your data seriously and apply multiple layers of protection:
-
-- **Encrypted Storage & Database Security:** All operational data is stored in a private, access-controlled **PostgreSQL** database with encryption at rest on the host storage volume. Message audit log records are designed for **AES-256-GCM** authenticated encryption at rest (with unique initialization vectors, authentication tags, and key-versioning support).
-- **Encryption in Transit:** All communication between Cash Mod, Discord's API, internal services, and the database uses encrypted transport (**TLS/SSL**) where supported by the deployment environment.
-- **Secret & Log Hygiene:** Diagnostic logs automatically redact sensitive credentials and tokens so that secrets and private data are not exposed in console or log outputs.
-- **Strict Access Controls:** Database access is restricted to authorized system administrators, and moderation/ticket records are accessible only to authorized server staff through designated staff channels and commands.
+- **Database & Cache Storage:** Primary operational data is stored in a private, access-controlled **PostgreSQL** database, with a local **SQLite** offline resilience cache on the bot host for temporary synchronization (such as AFK and ticket state recovery) and archived transcript files on controlled server storage.
+- **Encryption at Rest:** Guild message audit logs are encrypted using **AES-256-GCM** authenticated encryption (with per-record initialization vectors, authentication tags, and key versioning) and are never stored in plaintext. Sensitive member directory fields, feature event details, and OAuth token bundles are likewise encrypted at rest.
+- **Encryption in Transit:** Communication with Discord APIs, web clients (`https://commerzo.in`), and internal services uses TLS/HTTPS and authenticated internal transport.
+- **Access Controls & Log Hygiene:** Diagnostic logs automatically redact tokens, credentials, and secrets. Staff moderation views, message audit logs, and user dossiers are restricted strictly to authorized server moderators via role-based access checks.
 
 ---
 
 ## 4. Data Retention
 
-- **Temporary Voice Rooms (JTC):** Active room state is deleted automatically when the voice room becomes empty and is cleaned up. Saved private room presets remain until updated or deleted upon request.
-- **Study Leaderboard & Moderation Cases:** Retained for the lifetime of the community server to preserve accurate rankings and moderation history, unless a valid deletion request is processed.
-- **Support Tickets & Transcripts:** Retained for administrative, dispute-resolution, and community safety purposes.
+- **Temporary Voice Rooms:** Active JTC/private room runtime state is cleared automatically when empty rooms are cleaned up. Saved private VC presets remain until modified or deleted upon request.
+- **AFK Status & Mentions:** Active AFK status and recorded mention records are cleared when the user returns and sends a message (after delivering the DM digest).
+- **Support Ticket Transcripts:** Configured for a default retention of **14 days**, unless longer retention is required for unresolved moderation or safety investigations.
+- **Web Dashboard Sessions:** Expire automatically after **7 days** (or earlier upon logout or staff revocation).
+- **Study Statistics, Focus Tools & Moderation Records:** Retained while the server operates to preserve leaderboard accuracy, personal goal/Pomodoro history, and community safety enforcement, unless a valid deletion request is processed.
 
 ---
 
-## 5. Your Rights & Data Deletion
+## 5. Your Rights, Controls & Data Deletion
 
 You have the right to:
-- **Request Access:** Ask what data Cash Mod holds associated with your Discord User ID.
-- **Request Deletion:** Request the removal of your personal data (such as saved private VC presets, study statistics, or ticket records, subject to legitimate moderation and safety retention requirements).
-- **Opt Out of Optional Features:** You may avoid voice study tracking by not joining tracked study voice channels, and you may avoid ticket message logging by not opening a support ticket.
+- **Configure Dashboard Privacy Controls:** Adjust profile discoverability, VC activity visibility, study goal sharing, and non-partner DM preferences in **Settings → Privacy** on `https://commerzo.in`.
+- **Limit Optional Collection:** Avoid study tracking by not joining study voice channels, avoid AFK tracking by not enabling `/afk`, avoid ticket logging by not opening tickets, and revoke web dashboard access at any time.
+- **Request Access, Export, or Deletion:** Request a copy of data associated with your Discord User ID or request deletion of personal records (such as saved VC presets, goals/Pomodoro data, study records, or non-safety logs, subject to legitimate moderation and server-safety retention requirements).
 
-To submit a data access or deletion request, please contact the server administration via a support ticket in **Commerzo**
+To submit a privacy, access, or deletion request, please open a support ticket in the **Commerzo** Discord server or contact the administration using the details below.
 
 ---
 
 ## 6. Changes to This Policy
 
-We may update this Privacy Policy as features evolve. Any updates will be reflected by the **Last Updated** date at the top of this document.
+We may update this Privacy Policy as Cash Mod and Commerzo features evolve. Updates will be reflected by the **Last Updated** date at the top of this policy.
 
 ---
 
 ## 7. Contact
 
-If you have any questions about this Privacy Policy or Cash Mod's data practices:
-- **Discord:** Contact staff in the **Commerzo** server.
+If you have questions about this Privacy Policy or wish to exercise your data rights:
+- **Discord:** Open a support ticket or contact staff in the **Commerzo** server.
+- **Website:** `https://commerzo.in`
