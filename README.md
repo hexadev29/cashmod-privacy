@@ -2,7 +2,7 @@
 
 **Last Updated:** December 1, 2026
 
-This Privacy Policy explains how **Cash Mod** ("the Bot", "we", "us") collects, uses, stores, encrypts, and protects data when you interact with it on Discord, specifically within the **CA Study Hub** Discord community and its paired staff server.
+This Privacy Policy explains how **Cash Mod** ("the Bot", "we", "us") collects, uses, stores, encrypts, and protects data when you interact with it on Discord, specifically within the **Commerzo** Discord community and its paired staff server.
 
 By remaining in a server where Cash Mod operates or by interacting with its commands, voice channels, or support tickets, you acknowledge the practices described in this policy.
 
@@ -72,7 +72,7 @@ You have the right to:
 - **Request Deletion:** Request the removal of your personal data (such as saved private VC presets, study statistics, or ticket records, subject to legitimate moderation and safety retention requirements).
 - **Opt Out of Optional Features:** You may avoid voice study tracking by not joining tracked study voice channels, and you may avoid ticket message logging by not opening a support ticket.
 
-To submit a data access or deletion request, please contact the server administration via a support ticket in **CA Study Hub**
+To submit a data access or deletion request, please contact the server administration via a support ticket in **Commerzo**
 
 ---
 
@@ -85,5 +85,4 @@ We may update this Privacy Policy as features evolve. Any updates will be reflec
 ## 7. Contact
 
 If you have any questions about this Privacy Policy or Cash Mod's data practices:
-- **Discord:** Contact staff in the **CA Study Hub** server.
-- **Email:** [Your Contact Email]
+- **Discord:** Contact staff in the **Commerzo** server.
